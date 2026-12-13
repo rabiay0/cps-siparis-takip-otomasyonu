@@ -1,0 +1,44 @@
+{
+  "portal_url": "https://portal.example.com/",
+  "kullanici_adi": "",
+  "sifre": "",
+  "login_entry_text": "",
+  "supplier_portal_menu_index": 2,
+  "save_button_class": "button__mini-fab",
+
+  "enable_buyer_grup_filtresi": true,
+  "buyer_grup_filtresi": "Çorap",
+  "max_orders": 10,
+  "test_otomasyon_siparis_no": "",
+
+  "enable_auto_plan_insert": true,
+  "enable_overwrite_wrong_pl": false,
+  "enable_soon_to_actual_write": true,
+  "enable_auto_po_flow": false,
+  "auto_fallback_to_first_new_order": false,
+
+  "actualize_mode": "strict",
+  "actualize_max_past_days": 0,
+  "suspect_actual_max_age_days": 180,
+  "auto_plan_days_ahead": 14,
+
+  "driver_path": "",
+  "debug_screenshot_dir": "debug_shots",
+
+  "yukleme_tarihi_step_label": "CPS Yükleme Tarihi",
+  "step_offsets_from_loading": {
+    "kumas_iplik": 60,
+    "baski_nakis_boya": 50,
+    "uretim_baslangic": 42,
+    "mukemmel_pp_test": 35,
+    "mukemmel_pp": 30,
+    "gs_onay": 25,
+    "etiket_onay": 20,
+    "fit_onay": 18,
+    "uretim_bitis": 14,
+    "paketleme_baslangic": 7,
+    "paketleme_bitis": 5
+  },
+
+  "automation_selectors": {}
+}
